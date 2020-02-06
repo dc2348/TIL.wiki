@@ -1,5 +1,5 @@
 
-## 백서와 모범 사례
+## :sparkles: 백서와 모범 사례
 > 시험준비를 위해 꼭 읽어보셔야 하는 문서들 입니다.
 - [ ] [AWS 백서](https://aws.amazon.com/ko/whitepapers/)
   - [ ] [AWS 한국어 설명서 목록](https://aws.amazon.com/ko/blogs/korea/ko-documentation/)
@@ -14,7 +14,7 @@
   - [ ] [보안 모범사례(한글,2013년 11월)](https://d0.awsstatic.com/International/ko_KR/whitepapers/AWS_Security_Best_Practices_11052013.pdf)
 - [ ] [Well-Architected Framework](https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf)
 
-## 시험에서 주로 언급되는 서비스의 FAQ문서들
+## :sparkles: 시험에서 주로 언급되는 서비스의 FAQ문서들
 - [ ] [EC2](http://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/concepts.html) : AWS의 핵심서비스인 만큼 EC2에 대한 내용은 무척 비중있게 다루어집니다.
   - [ ] [인스턴스 및 AMI](http://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/ec2-instances-and-amis.html)
   - [ ] [인스턴스 유형](http://docs.aws.amazon.com/ko_kr/AWSEC2/latest/UserGuide/instance-types.html)
