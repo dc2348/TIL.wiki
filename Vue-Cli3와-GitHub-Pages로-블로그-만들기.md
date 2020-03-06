@@ -1,4 +1,6 @@
-블로그 주소 : https://dc2348.github.io/
+블로그 주소 : 
+- https://dc2348.github.io/
+
 Post 주소 :
 - https://dc2348.github.io/posts/1
 - https://dc2348.github.io/posts/2
@@ -10,4 +12,6 @@ Post 주소 :
 - https://dc2348.github.io/posts/8
 - https://dc2348.github.io/posts/9
 - https://dc2348.github.io/posts/10
-About 주소 : https://dc2348.github.io/about
+
+About 주소 : 
+- https://dc2348.github.io/about
