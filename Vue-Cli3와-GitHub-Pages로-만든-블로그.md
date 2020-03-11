@@ -20,6 +20,7 @@ Post 주소 :
 - https://dc2348.github.io/posts/16
 - https://dc2348.github.io/posts/17
 - https://dc2348.github.io/posts/18
+- https://dc2348.github.io/posts/19
 
 About 주소 : 
 - https://dc2348.github.io/about
